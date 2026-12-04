@@ -12075,5 +12075,683 @@
     "relevance": "medium",
     "highlight": false,
     "cluster_id": "c_b2d918bb14"
+  },
+  "https://www.thinkgeoenergy.com/us-signs-into-law-new-measures-to-streamline-geothermal-permitting-and-facilitate-lease-sales/": {
+    "id": "1efc1fbb9184",
+    "url": "https://www.thinkgeoenergy.com/us-signs-into-law-new-measures-to-streamline-geothermal-permitting-and-facilitate-lease-sales/",
+    "title": "US signs into law new measures to streamline geothermal permitting and facilitate lease sales",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-04T19:04:16+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "The U.S. government has passed a law to make it easier and faster to develop geothermal energy projects (systems that tap heat from deep underground rock). The law speeds up the permitting process by giving agencies strict deadlines, requires the government to hold lease sales more frequently so companies can bid on land to explore geothermal resources, and simplifies rules for certain types of test wells and drilling activities. It also creates a new ombudsman position to help resolve disputes and requires the government to publish updated guidelines for geothermal operations.",
+    "key_figures": [
+      "30 days for Interior to confirm drilling permit application completeness",
+      "30 days for Interior to grant drilling permit decision",
+      "60 days to appoint Geothermal Ombudsman",
+      "50% federal geothermal resource ownership threshold",
+      "5 acres disturbance limit for NEPA exemption",
+      "150-acre lease cap",
+      "5 year prior drilling site threshold",
+      "20 miles geothermal transmission line limit",
+      "10 year corridor approval threshold",
+      "1 year deadline to identify NEPA review gaps",
+      "270 days to publish updated Gold Book",
+      "5 year Gold Book review interval",
+      "30 September 2033 cost recovery sunset date",
+      "Annual geothermal lease sale requirement"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "legislation",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_46a26463ec"
+  },
+  "https://www.thinkgeoenergy.com/cornish-lithium-selects-lilac-solutions-lithium-extraction-technology-for-geothermal-lithium-project/": {
+    "id": "adcd7eec28fc",
+    "url": "https://www.thinkgeoenergy.com/cornish-lithium-selects-lilac-solutions-lithium-extraction-technology-for-geothermal-lithium-project/",
+    "title": "Cornish Lithium selects Lilac Solutions’ extraction technology for geothermal lithium project",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-04T10:20:47+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A UK company called Cornish Lithium has partnered with Lilac Solutions to extract lithium (a valuable metal used in batteries) from hot geothermal water at a project site in Cornwall. Rather than using traditional evaporation ponds, Lilac's technology uses special ceramic beads to pull lithium from the brine (salt water), which is more efficient and uses less water and land. Drilling is planned to start in December 2026, and the project aims to demonstrate this process before potentially building multiple production facilities across Cornwall.",
+    "key_figures": [
+      "December 2026 drilling start date"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "materials",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_adcd7eec28"
+  },
+  "https://www.thinkgeoenergy.com/iceland-invites-more-countries-into-geothermal-cooperation/": {
+    "id": "ddf9dfbce3dd",
+    "url": "https://www.thinkgeoenergy.com/iceland-invites-more-countries-into-geothermal-cooperation/",
+    "title": "Iceland invites more countries into geothermal cooperation",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-03T18:39:13+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Iceland and New Zealand are expanding their superhot rock geothermal research programs—which involve drilling into extremely hot rock underground to extract energy—to include other countries like Hungary and Turkey. Teams from these nations are sharing knowledge about drilling techniques, well design (the structure of boreholes), and materials that can withstand extreme temperatures. Iceland's IDDP-3 project, a test well being drilled at Nesjavellir, aims to demonstrate that superhot geothermal resources can produce significantly more energy than conventional geothermal wells, though the technology still needs to prove it can operate reliably under these harsh conditions.",
+    "key_figures": [],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "materials",
+      "subsurface mapping"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_ddf9dfbce3"
+  },
+  "https://www.thinkgeoenergy.com/alaska-state-authority-approves-10m-equity-investment-in-geothermal-developer/": {
+    "id": "6501c48f82b5",
+    "url": "https://www.thinkgeoenergy.com/alaska-state-authority-approves-10m-equity-investment-in-geothermal-developer/",
+    "title": "Alaska state authority approves $10M equity investment in geothermal developer",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-03T10:30:45+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Alaska's state investment authority approved $10 million in funding for GeoAlaska, a company developing geothermal energy (heat from deep underground rock) at Mount Augustine volcano. The project could eventually produce up to 224 megawatts of renewable electricity, and the company plans to start by drilling an exploratory well to test rock temperature, water flow, and chemical composition at different depths before building the full power plant.",
+    "key_figures": [
+      "$10 million equity investment",
+      "224 MW potential power production",
+      "750 MW winter peak demand (Alaska Railbelt reference)",
+      "$8 million DOE grant",
+      "44 production and injection wells planned",
+      "2022 state exploration permits received"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_6501c48f82"
+  },
+  "https://www.thinkgeoenergy.com/egs-and-closed-loop-geothermal-options-for-turkiye-at-igis/": {
+    "id": "e9f84bdb1c1b",
+    "url": "https://www.thinkgeoenergy.com/egs-and-closed-loop-geothermal-options-for-turkiye-at-igis/",
+    "title": "EGS and closed-loop geothermal options for Türkiye at IGIS",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-02T10:00:56+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Experts at a geothermal investment conference in Turkey discussed two advanced approaches for tapping heat from hot rock deep underground. Enhanced geothermal systems (EGS) artificially create pathways for hot water to flow through rock by using pressure to open fractures, while closed-loop systems circulate fluid through sealed pipes without relying on natural underground water. Both technologies allow geothermal projects to be built in more locations by engineering the underground conditions rather than depending on naturally favorable geology.",
+    "key_figures": [
+      "87% drilling proportion of capital cost (Geretsried project)",
+      "12 to 25 m per hour rate of penetration improvement (laterals)",
+      "14 days to 2 days connection time reduction",
+      "3 to 5 km well depth (Green Therma single-well design)",
+      "10 km depth threshold (Eavor technology development)",
+      "5 to 10 MW initial plant capacity (recommended for Turkey)",
+      "50 MW phase target capacity",
+      "60 to 30 days drilling time reduction (US EGS project, four wells)",
+      "December 2025 grid delivery start (Geretsried)",
+      "1962 exploration data collection start date (MTA Turkey)"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "materials",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_e9f84bdb1c"
+  },
+  "https://www.thinkgeoenergy.com/kmt-transitions-to-science-led-operating-model-and-secures-new-hosting-in-iceland/": {
+    "id": "ed9ca1aaa11b",
+    "url": "https://www.thinkgeoenergy.com/kmt-transitions-to-science-led-operating-model-and-secures-new-hosting-in-iceland/",
+    "title": "KMT transitions to science-led operating model and secures new hosting in Iceland",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-01T19:46:48+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "The Krafla Magma Testbed (KMT), an international research project in Iceland studying magma systems (molten rock underground) for geothermal energy advancement, has completed its initial technical planning phase and is reorganizing. The project is shifting to a science-focused model with new administrative support from an Icelandic energy cluster, while maintaining its independent scientific mission and international partnerships developed over several years of collaborative work.",
+    "key_figures": [],
+    "keywords": [
+      "drilling",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_ed9ca1aaa1"
+  },
+  "https://www.thinkgeoenergy.com/permit-granted-for-construction-of-zagocha-geothermal-power-plant-in-croatia/": {
+    "id": "f6cf3d203527",
+    "url": "https://www.thinkgeoenergy.com/permit-granted-for-construction-of-zagocha-geothermal-power-plant-in-croatia/",
+    "title": "Permit granted for construction of Zagocha geothermal power plant in Croatia",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-01T14:14:23+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Croatia has approved construction of a large geothermal power plant called Zagocha that will generate electricity by tapping into naturally hot rock deep underground. The plant will use four wells to access geothermal resources and is expected to produce enough clean energy annually to power over 42,000 homes, becoming Croatia's second operational geothermal facility.",
+    "key_figures": [
+      "20 MWe installed capacity",
+      "130,000 MWh annual output",
+      "42,000 households powered",
+      "4 wells (2 production, 2 injection)",
+      "EUR 162.3 million investment",
+      "202 °C bottomhole temperature at 4,582 meters depth",
+      "211 °C maximum bottomhole temperature",
+      "180 °C wellhead temperature"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_f6cf3d2035"
+  },
+  "https://www.thinkgeoenergy.com/gto-technologies-ensuring-long-term-enhanced-geothermal-performance-through-conformance-control/": {
+    "id": "970015bcd813",
+    "url": "https://www.thinkgeoenergy.com/gto-technologies-ensuring-long-term-enhanced-geothermal-performance-through-conformance-control/",
+    "title": "GTO Technologies – Ensuring long-term Enhanced Geothermal performance through conformance control",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-11-30T17:05:15+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A US company called GTO Technologies is developing a specialized valve system (called a sliding sleeve) that helps geothermal power plants maintain efficient water circulation through hot rock over many decades. Unlike oil and gas operations, Enhanced Geothermal Systems (EGS) need to continuously pump large volumes of water through artificially created fractures to extract heat, and the new technology allows operators to adjust where water flows after the initial rock fracturing is complete, preventing water from taking shortcuts and ensuring better long-term heat extraction.",
+    "key_figures": [
+      "USD 5.3 million research program funding",
+      "225°C temperature rating for wellbore tractor",
+      "Seed funding completed December 2024",
+      "Three operating positions on sliding sleeve"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "materials",
+      "sensors",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_970015bcd8"
+  },
+  "https://www.thinkgeoenergy.com/ormat-to-acquire-coso-geothermal-power-complex-in-california/": {
+    "id": "4210e1805b20",
+    "url": "https://www.thinkgeoenergy.com/ormat-to-acquire-coso-geothermal-power-complex-in-california/",
+    "title": "Ormat to acquire Coso geothermal power complex in California",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-11-30T13:45:47+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Ormat Technologies is buying the Coso geothermal power complex in California, which currently generates 105 MW of electricity from four operating power plants. The deal includes leases for enhanced geothermal systems (EGS—a technology that creates artificial reservoirs in hot rock deep underground to generate power), which could potentially support up to 470 MW of additional capacity, plus battery storage projects. Ormat plans to improve the complex's performance and build a new 137 MW power plant, expecting to begin integration work in 2027.",
+    "key_figures": [
+      "470 MW enhanced geothermal potential",
+      "105 MW average net generating capacity (current)",
+      "270 MW nameplate capacity",
+      "60% of production under existing contracts",
+      "40% of production under existing contracts",
+      "December 2036 contract expiration (60% of output)",
+      "December 2041 contract expiration (40% of output)",
+      "137 MW new power plant planned",
+      "2027 integration timeline"
+    ],
+    "keywords": [
+      "funding",
+      "subsurface mapping"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_4210e1805b"
+  },
+  "https://www.thinkgeoenergy.com/geothermal-investment-igis-cappadocia-energy-security-panel/": {
+    "id": "de1bd95cf599",
+    "url": "https://www.thinkgeoenergy.com/geothermal-investment-igis-cappadocia-energy-security-panel/",
+    "title": "Geothermal investment must scale up, Cappadocia summit hears",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-11-30T09:56:33+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Industry leaders gathered in Turkey to discuss how geothermal energy can grow from a small energy source into a major strategic resource. They emphasized that geothermal projects need to be much larger in scale to attract major investors and governments, and that countries like Turkey have successfully built geothermal capacity but need new policies and financing support to continue growing. Experts highlighted that enhanced geothermal systems (EGS—technology that creates reservoirs of hot water in rock where none naturally exists) and other new approaches could make geothermal viable in regions without naturally occurring geothermal resources.",
+    "key_figures": [
+      "60 MW installed geothermal capacity in Turkey in 2008",
+      "1,800 MW installed geothermal capacity in Turkey today",
+      "68 geothermal power plants in Turkey",
+      "50 to 200 MW typical conventional plant capacity",
+      "1 GW (1,000 MW) or more needed for major developers",
+      "50% to 80% of planned steam output required to prove before project financing",
+      "10 to 15 wells typical for 50 MW project",
+      "USD 30 to 100 million drilling costs per project"
+    ],
+    "keywords": [
+      "drilling",
+      "funding",
+      "legislation"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_de1bd95cf5"
+  },
+  "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects": {
+    "id": "659b7b319e4b",
+    "url": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+    "title": "New permitting reform law could boost geothermal power plants",
+    "source": "Canary Media",
+    "published": "2026-12-03T22:00:00+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A new law is making it easier to get permission to build geothermal power plants (facilities that generate electricity by tapping into Earth's heat). This is important because new drilling technology now allows geothermal energy to be harvested in more locations across the country, potentially providing reliable clean energy day and night, but construction projects have faced bureaucratic obstacles that this reform aims to reduce.",
+    "key_figures": [],
+    "keywords": [
+      "legislation",
+      "drilling"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_46a26463ec"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003159?dgcid=rss_sd_all": {
+    "id": "82a7886d0b1a",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003159?dgcid=rss_sd_all",
+    "title": "Integrating magnetic curie point depth and gravity-derived Moho structure to evaluate the regional geothermal system of Central Java, Indonesia",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-04",
+    "plain_summary": "Researchers used two geophysical techniques to better understand the heat potential of Central Java's underground rock layers. They analyzed the Curie point depth (the temperature at which rocks lose their magnetic properties) and the Moho boundary (the transition zone between Earth's crust and the mantle below it) to assess whether the region is suitable for superhot rock geothermal energy development.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_82a7886d0b"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0FKaTM1eDlmNGtFM3QwdW53Qm9WRWtnMnlHNXFrWUpYVmZNQnBLenJZMktZZlUzcmhFbnQ3SUdraTh0X3hOZVpUY0M4d2ZOUjYyOE12Y3gwbnFsQkEzWl80OV9YSzR4Um1IVzl6dVgwM240bHlhMUF2NkNNT09fZDRB?oc=5": {
+    "id": "ca47c8124abd",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0FKaTM1eDlmNGtFM3QwdW53Qm9WRWtnMnlHNXFrWUpYVmZNQnBLenJZMktZZlUzcmhFbnQ3SUdraTh0X3hOZVpUY0M4d2ZOUjYyOE12Y3gwbnFsQkEzWl80OV9YSzR4Um1IVzl6dVgwM240bHlhMUF2NkNNT09fZDRB?oc=5",
+    "title": "Laser drill melts hard rock to unlock geothermal power almost anywhere",
+    "source": "New Atlas",
+    "published": "2026-12-04T18:57:37+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A new drilling technology uses lasers to melt through hard rock, making it possible to access geothermal energy (heat from deep underground) in many more locations than traditional drilling methods allow. This innovation could expand where geothermal power plants can be built by overcoming the challenge of drilling through extremely hard rock formations that conventional tools struggle with.",
+    "key_figures": [],
+    "keywords": [
+      "drilling"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_2d09a8f67f"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWpEZ0JrTlNHelAzZ2Voa3pwWllmcjlhelNpQlcxVzBTSXl4eGVCTHNnMUl5bXBnZVdoTlFQQ0UydXgxS0o2N2dET2NQdW1BamtjRlVLQ1VrSHhFQWJuSG45bkJtcXhCNnhLbjBOQzdWV1MyVUc3OXFxalBWMU9qXzlNdk82QzM0VGVoaFczcXNlR3FwVElCbGlLVklDS2VmZjBPUjNVcFBYQnR1?oc=5": {
+    "id": "1e1656c75080",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWpEZ0JrTlNHelAzZ2Voa3pwWllmcjlhelNpQlcxVzBTSXl4eGVCTHNnMUl5bXBnZVdoTlFQQ0UydXgxS0o2N2dET2NQdW1BamtjRlVLQ1VrSHhFQWJuSG45bkJtcXhCNnhLbjBOQzdWV1MyVUc3OXFxalBWMU9qXzlNdk82QzM0VGVoaFczcXNlR3FwVElCbGlLVklDS2VmZjBPUjNVcFBYQnR1?oc=5",
+    "title": "Department of Energy selects LLNL for funding to advance superhot geothermal energy",
+    "source": "Lawrence Livermore National Laboratory (.gov)",
+    "published": "2026-12-03T15:42:24+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "The U.S. Department of Energy has awarded funding to Lawrence Livermore National Laboratory to help develop superhot rock geothermal technology, which taps into extremely hot rock deep underground to generate energy. This selection highlights government support for advancing alternative energy sources that could provide reliable, clean power.",
+    "key_figures": [],
+    "keywords": [
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_963514b0d5"
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY3pfOHI2UkpkempPN3hoMzNJZnBJYTY5YUVzcFI3UHdkb3RqamVRTnI0bVAwMHlzd2JTQ2hZQVNGbXFES1lwYlROSFV3cjJfa0wyMkE1VlQ3VFVLSmdXcXJ0aVNRWjI1Y1VKTzhZVmR0YXVuWG1IMnczTkNsTHg5UXBDTkxNQk5ob1pWYVRGQUpNT2htWkJXTDFOVzVIcTVwVm9ta1B4dXZtRGVfZFVoQmRXcEEzeHlBZENVWDYzbzVPbWp2Z2xacmtRQ0Y4Qm5XX2tGXw?oc=5": {
+    "id": "860e36b11328",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY3pfOHI2UkpkempPN3hoMzNJZnBJYTY5YUVzcFI3UHdkb3RqamVRTnI0bVAwMHlzd2JTQ2hZQVNGbXFES1lwYlROSFV3cjJfa0wyMkE1VlQ3VFVLSmdXcXJ0aVNRWjI1Y1VKTzhZVmR0YXVuWG1IMnczTkNsTHg5UXBDTkxNQk5ob1pWYVRGQUpNT2htWkJXTDFOVzVIcTVwVm9ta1B4dXZtRGVfZFVoQmRXcEEzeHlBZENVWDYzbzVPbWp2Z2xacmtRQ0Y4Qm5XX2tGXw?oc=5",
+    "title": "Sage Geosystems Selected for ARPA-E Project to Advance Superhot Geothermal Energy",
+    "source": "Business Wire",
+    "published": "2026-12-03T21:05:00+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Sage Geosystems has been chosen by ARPA-E (a U.S. government energy research agency) to work on a project developing superhot rock geothermal technology, which taps into extremely hot rock deep underground to generate energy. This selection indicates government support for advancing this emerging renewable energy approach.",
+    "key_figures": [],
+    "keywords": [
+      "drilling",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_963514b0d5"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanNLUFZhUUZqVG1Ba1EzZEczNTFhbUYyTkIwTXp3M2JIRlR4MXBHU2R3ZFBVanNIZ0htaFlnSEI1dXMxa3lLbkdCZzR6VXItZFlpSVhkOTA4UzNXc0dRZGo2ektwWm93T0JoYTZYRWZKMmNNLTFKV0s0UHF5WnJxTE03c3h0dExzQW1QNkx0Zjd0MlExLWhUcjgzZ0ZhRmpnak4tYmhzUQ?oc=5": {
+    "id": "283480ab5020",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanNLUFZhUUZqVG1Ba1EzZEczNTFhbUYyTkIwTXp3M2JIRlR4MXBHU2R3ZFBVanNIZ0htaFlnSEI1dXMxa3lLbkdCZzR6VXItZFlpSVhkOTA4UzNXc0dRZGo2ektwWm93T0JoYTZYRWZKMmNNLTFKV0s0UHF5WnJxTE03c3h0dExzQW1QNkx0Zjd0MlExLWhUcjgzZ0ZhRmpnak4tYmhzUQ?oc=5",
+    "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+    "source": "TechCrunch",
+    "published": "2026-12-03T11:00:00+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A geothermal startup is exploring the use of lasers as an alternative method for drilling into the Earth to access heat from deep rock formations. The company claims this laser-based approach could reduce drilling expenses by as much as 95% compared to traditional drilling methods, potentially making superhot rock geothermal energy projects much more economically viable.",
+    "key_figures": [
+      "95% drilling cost reduction"
+    ],
+    "keywords": [
+      "drilling"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_2d09a8f67f"
+  },
+  "https://www.thinkgeoenergy.com/igis-2026-panel-weighs-geothermal-direct-use-and-minerals/": {
+    "id": "06bfad5704db",
+    "url": "https://www.thinkgeoenergy.com/igis-2026-panel-weighs-geothermal-direct-use-and-minerals/",
+    "title": "IGIS 2026 panel weighs geothermal direct use and minerals",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-04T14:05:44+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A panel at an international geothermal investment conference discussed ways to make geothermal energy more valuable by extracting useful minerals like lithium and arsenic from the hot, mineral-rich water, capturing CO2 gas for industrial use, and using the heat directly for agriculture and heating instead of just making electricity. Speakers highlighted that Turkey has geothermal resources with lower lithium concentrations than California's Salton Sea, but that combining multiple products from geothermal fluids—rather than focusing on just one mineral—could make these projects economically viable in the future.",
+    "key_figures": [
+      "USD 5,000–6,000 per tonne lithium price (2010s)",
+      "USD 80,000 per tonne lithium price (2021–2023)",
+      "200–400 mg/litre lithium concentration (Salton Sea, California)",
+      "2–27 mg/litre lithium concentration (Turkey)",
+      "100 °C temperature threshold for low-temperature geothermal",
+      "11.66 TWh geothermal electricity generated (Turkey, 2025)"
+    ],
+    "keywords": [
+      "drilling",
+      "subsurface mapping",
+      "funding",
+      "materials"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_06bfad5704"
+  },
+  "https://www.thinkgeoenergy.com/tender-turnkey-geothermal-well-drilling-services-for-four-sites-in-croatia/": {
+    "id": "dc2337c808a6",
+    "url": "https://www.thinkgeoenergy.com/tender-turnkey-geothermal-well-drilling-services-for-four-sites-in-croatia/",
+    "title": "Tender – Turnkey geothermal well drilling services for four sites in Croatia",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-03T14:58:17+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Croatia's government is seeking contractors to drill four exploratory geothermal wells (boreholes that tap into Earth's internal heat) at different locations across the country. The project includes designing the wells, constructing them, testing their performance, and installing pumping equipment to extract geothermal resources. This follows successful initial test drilling at each site and has received EUR 35 million in funding to support the expansion.",
+    "key_figures": [
+      "4 exploratory geothermal wells",
+      "EUR 35 million grant",
+      "Bid deadline: 11 January 2027",
+      "4 locations: Velika Gorica, Osijek, Vinkovci, Zapresic"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_dc2337c808"
+  },
+  "https://www.thinkgeoenergy.com/fabulous-power-secures-construction-permit-for-sihuangziping-ii-geothermal-power-plant-taiwan/": {
+    "id": "3b65c4508605",
+    "url": "https://www.thinkgeoenergy.com/fabulous-power-secures-construction-permit-for-sihuangziping-ii-geothermal-power-plant-taiwan/",
+    "title": "Fabulous Power secures establishment permit for Sihuangziping II geothermal power plant, Taiwan",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-03T12:39:50+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A company called Fabulous Power has received permission to build a 19.8-megawatt geothermal power plant (a facility that generates electricity from heat deep underground) in Taiwan, which would be the largest geothermal plant in the country. The company already operates smaller geothermal plants in Taiwan, including one that extracts heat from volcanic rock sources and has successfully managed the challenging acidic hot fluids from these volcanic areas while maintaining over 90% reliability.",
+    "key_figures": [
+      "19.8 MW plant capacity",
+      "4.2 MW Qingshui plant capacity",
+      "1.2 MW Sihuangziping plant capacity",
+      "90% reliability rate",
+      "20% improvement in inspection efficiency",
+      "5% increase in power generation efficiency",
+      "4.2 MW planned capacity for future projects"
+    ],
+    "keywords": [
+      "funding",
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_3b65c45086"
+  },
+  "https://www.thinkgeoenergy.com/empower-project-seeks-to-improve-efficiency-of-low-temperature-geothermal-power-generation/": {
+    "id": "ff7952c89e85",
+    "url": "https://www.thinkgeoenergy.com/empower-project-seeks-to-improve-efficiency-of-low-temperature-geothermal-power-generation/",
+    "title": "EMPOWER project seeks to improve efficiency of low-temperature geothermal power generation",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-03T11:24:13+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A European research project called EMPOWER is developing improved technology to generate electricity from lower-temperature geothermal heat sources (below 150°C) and industrial waste heat. The key innovation is a new two-phase turbine design that works with partially evaporated fluid, allowing more heat to be converted to electricity more efficiently and at lower cost than current methods. If successful, this technology could help Europe use abundant low-temperature heat resources that are currently wasted.",
+    "key_figures": [
+      "€2,498,475 EU funding",
+      "150°C temperature threshold",
+      "98°C thermal water at Neustadt-Glewe plant",
+      "230 kWe installed capacity at Neustadt-Glewe",
+      "2.5% net electrical efficiency at Neustadt-Glewe",
+      "1.8 MW ORC at ORI Martin steel plant",
+      "40% of available heat expelled in cement industry",
+      "30% more power output target",
+      "20% lower system cost target",
+      "30% lower greenhouse gas emissions target",
+      "TRL 2 to TRL 4 advancement target",
+      "December 2028 project end date"
+    ],
+    "keywords": [
+      "drilling",
+      "materials",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_ff7952c89e"
+  },
+  "https://www.thinkgeoenergy.com/nominations-open-2027-ruggero-bertani-european-geothermal-innovation-award/": {
+    "id": "adb7dc76d385",
+    "url": "https://www.thinkgeoenergy.com/nominations-open-2027-ruggero-bertani-european-geothermal-innovation-award/",
+    "title": "Nominations open – 2027 Ruggero Bertani European Geothermal Innovation Award",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-02T13:49:39+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A European award for geothermal innovation is now accepting nominations until January 7, 2027. The prize recognizes companies and researchers who develop new technologies or conduct important studies that advance geothermal energy. Last year's winner created a special truck that uses seismic surveys (sound waves sent into the ground to map subsurface rock layers) with very quiet operation, allowing nighttime mapping work in cities without disturbing residents.",
+    "key_figures": [
+      "7 January 2027 application deadline",
+      "25 February 2027 award announcement at GeoTHERM 2027 in Offenburg, Germany"
+    ],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_adb7dc76d3"
+  },
+  "https://www.thinkgeoenergy.com/geolac-2027-to-bring-together-the-latin-america-and-caribbean-geothermal-sector-in-costa-rica/": {
+    "id": "bb48e2d16fd8",
+    "url": "https://www.thinkgeoenergy.com/geolac-2027-to-bring-together-the-latin-america-and-caribbean-geothermal-sector-in-costa-rica/",
+    "title": "GEOLAC 2027 to bring together the Latin America and Caribbean geothermal sector in Costa Rica",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-02T08:21:32+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "The 13th Latin American and Caribbean Geothermal Congress (GEOLAC 2027) will convene in Costa Rica in February 2027, bringing together government officials, energy companies, investors, and technology providers to discuss how to advance geothermal projects in the region. The conference will focus on overcoming barriers to turning geothermal potential into actual power generation, with particular attention to emerging technologies like enhanced geothermal systems (EGS—methods to artificially create or improve heat extraction from rock formations) and financing solutions for drilling operations.",
+    "key_figures": [
+      "13th edition of congress",
+      "3-4 February 2027",
+      "10% discount on registration"
+    ],
+    "keywords": [
+      "drilling",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_bb48e2d16f"
+  },
+  "https://www.thinkgeoenergy.com/geothermal-heating-plant-in-turek-poland-targets-operations-by-1st-half-of-2027/": {
+    "id": "9b51266a3f87",
+    "url": "https://www.thinkgeoenergy.com/geothermal-heating-plant-in-turek-poland-targets-operations-by-1st-half-of-2027/",
+    "title": "Geothermal heating plant in Turek, Poland targets operations by 1st half of 2027",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-01T18:19:29+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "A geothermal heating plant in Turek, Poland is expected to begin operations in the first half of 2027. The facility uses heat from underground wells to provide thermal energy (measured as 3.5 MWt, or megawatts of heat output) to the community. The project experienced delays due to blockages in one of the wells that needed cleaning, but construction was completed by June 2026. The plant received government funding through Poland's Geotermia Plus program to support drilling, construction of the heating facility, and connecting the production and absorption wells.",
+    "key_figures": [
+      "3.5 MWt thermal capacity",
+      "PLN 37 million (USD 9 million) grant",
+      "PLN 36.6 million loan",
+      "1st half of 2027 target operations start",
+      "June 2026 construction completion",
+      "1.5 year well idle period"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_9b51266a3f"
+  },
+  "https://www.thinkgeoenergy.com/request-for-eoi-consultancy-for-developing-kenyas-national-geothermal-strategy/": {
+    "id": "8c0418d7f392",
+    "url": "https://www.thinkgeoenergy.com/request-for-eoi-consultancy-for-developing-kenyas-national-geothermal-strategy/",
+    "title": "Request for EOI – Consultancy for developing Kenya’s National Geothermal Strategy",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-01T11:30:17+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Kenya's government is hiring consulting firms to help develop a national geothermal energy strategy covering 2026-2036. The strategy will set targets for geothermal growth (energy generated from heat deep underground) and propose new ways to fund large geothermal projects. Interested consulting firms must apply by December 22, 2026, and the selected consultant will work for 8 months starting in April 2027.",
+    "key_figures": [
+      "8 months contract duration",
+      "5-8 firms in shortlist",
+      "December 22, 2026 application deadline",
+      "April 2027 assignment start date"
+    ],
+    "keywords": [
+      "funding",
+      "legislation"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_8c0418d7f3"
+  },
+  "https://www.thinkgeoenergy.com/webinar-endes-strategic-roadmap-for-geothermal-in-bolivia-4-december-2026/": {
+    "id": "582262f3c6a9",
+    "url": "https://www.thinkgeoenergy.com/webinar-endes-strategic-roadmap-for-geothermal-in-bolivia-4-december-2026/",
+    "title": "Webinar – ENDE’S strategic roadmap for geothermal in Bolivia, 4 December 2026",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-11-30T17:08:28+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Bolivia is developing geothermal energy (heat from deep underground rock used to generate electricity) as a clean power source, with a planned 100 MW expansion of the Laguna Colorada Geothermal Complex. The country's national electricity company is using advanced computer modeling tools and equipment to map underground rock formations and simulate how hot water will flow through them, helping reduce exploration risks and attract international investment partners.",
+    "key_figures": [
+      "5 MW Pilot",
+      "100 MW Power Plant expansion",
+      "10 years international experience"
+    ],
+    "keywords": [
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_582262f3c6"
+  },
+  "https://www.thinkgeoenergy.com/surface-geothermal-exploration-campaign-ongoing-at-fogo-cabo-verde/": {
+    "id": "fde047d6f40a",
+    "url": "https://www.thinkgeoenergy.com/surface-geothermal-exploration-campaign-ongoing-at-fogo-cabo-verde/",
+    "title": "Surface geothermal exploration campaign ongoing at Fogo, Cabo Verde",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-11-30T08:25:14+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Scientists from Spain and partner institutions across Europe and Africa are studying the island of Fogo in Cabo Verde to assess whether it has potential for geothermal energy development. They're using techniques like seismic noise measurement (listening to vibrations in the ground), gravity surveys (measuring variations in Earth's gravitational pull), and chemical sampling of volcanic gases to map underground heat sources and understand the geothermal system beneath the island. This research is part of a larger European-funded project to help small island nations develop geothermal energy as a cleaner alternative to importing expensive fossil fuels.",
+    "key_figures": [
+      "March 2027 and March 2028 (planned campaign dates)"
+    ],
+    "keywords": [
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_fde047d6f4"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003147?dgcid=rss_sd_all": {
+    "id": "519ec68f465e",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003147?dgcid=rss_sd_all",
+    "title": "Regional geothermal screening of the Kelud–Ijen volcanic segment, East Java, Sunda Arc: Moho–Curie depth relationships and thermal variability",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-04",
+    "plain_summary": "Researchers studied the geothermal potential of a volcanic region in East Java, Indonesia by analyzing the depth of the Moho (the boundary between Earth's crust and upper mantle) and the Curie depth (the depth where rocks become too hot to be magnetic). Understanding these thermal boundaries helps identify areas where rock underground is hot enough to be useful for geothermal energy production.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_519ec68f46"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0377027326002519?dgcid=rss_sd_all": {
+    "id": "cfb58ef99f84",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377027326002519?dgcid=rss_sd_all",
+    "title": "Eruption onset and caldera formation within thin elastic crust above large silicic magma bodies",
+    "source": "J. Volcanology & Geothermal Research (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-04",
+    "plain_summary": "This research article examines how volcanic eruptions begin and calderas (large bowl-shaped depressions formed when magma chambers empty) form above massive underground pools of molten silica-rich rock. The study focuses on understanding the mechanical behavior of thin, flexible rock layers (elastic crust) that sit on top of these large magma bodies, which is relevant to understanding geothermal systems where hot rock and magma are present underground.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_cfb58ef99f"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0377027326002283?dgcid=rss_sd_all": {
+    "id": "a86f3faa1a53",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377027326002283?dgcid=rss_sd_all",
+    "title": "The most recent volcanic activity of the Manda Hararo rift segment (Central Afar, Ethiopia): new dating and petrological processes associated with the eruption sequences",
+    "source": "J. Volcanology & Geothermal Research (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-04",
+    "plain_summary": "Scientists studied recent volcanic activity in Ethiopia's Manda Hararo rift segment (a region where Earth's crust is being pulled apart) by analyzing lava samples and mapping their age. The research examined what geological processes caused different eruption sequences in this geothermally active area.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_a86f3faa1a"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0377027326002192?dgcid=rss_sd_all": {
+    "id": "9a0858d6f06c",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377027326002192?dgcid=rss_sd_all",
+    "title": "Unsupervised classification and displacement estimation of ultra-long-period seismic signals at Mount Marapi",
+    "source": "J. Volcanology & Geothermal Research (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-04",
+    "plain_summary": "Researchers developed methods to automatically classify and measure movements from very-long-period seismic signals (vibrations in the Earth that last much longer than typical earthquakes) recorded at Mount Marapi volcano. This technique helps scientists understand underground processes by analyzing seismic data without manual labeling, which could have applications for monitoring volcanic and geothermal activity.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping",
+      "sensors"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_9a0858d6f0"
+  },
+  "https://www.geothermalcanada.org/news/2026/12/1/50-million-up-for-grabs-through-the-agricultural-clean-technology-program-intake": {
+    "id": "fd3be0576bd1",
+    "url": "https://www.geothermalcanada.org/news/2026/12/1/50-million-up-for-grabs-through-the-agricultural-clean-technology-program-intake",
+    "title": "$50 million up for grabs through the Agricultural Clean Technology Program intake",
+    "source": "Geothermal Canada",
+    "published": "2026-11-30T05:03:00+00:00",
+    "date_added": "2026-12-04",
+    "plain_summary": "Canada is offering up to $50 million in grants to farms and agricultural businesses to help them adopt cleaner technologies that reduce greenhouse gas emissions (pollution that contributes to climate change). Eligible projects can receive between $50,000 and $2 million to purchase and install equipment like energy-efficient farm machinery, cleaner fuel systems, or geothermal systems (which use heat from underground to provide heating or power). Applications must be submitted by December 23, 2026, and projects must be completed by March 31, 2028.",
+    "key_figures": [
+      "$50 million total funding available",
+      "$50,000 to $2 million per project grant range",
+      "546 projects announced to date under ACT Program",
+      "$327 million total funding across all ACT Program projects",
+      "December 23, 2026 application deadline",
+      "March 31, 2028 project completion deadline"
+    ],
+    "keywords": [
+      "funding",
+      "legislation"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_fd3be0576b"
   }
 }
