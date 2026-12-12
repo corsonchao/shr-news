@@ -12753,5 +12753,515 @@
     "relevance": "medium",
     "highlight": false,
     "cluster_id": "c_fd3be0576b"
+  },
+  "https://www.thinkgeoenergy.com/cindrigo-completes-acquisition-of-geothermal-developer-in-germany/": {
+    "id": "2f75fad4b3f3",
+    "url": "https://www.thinkgeoenergy.com/cindrigo-completes-acquisition-of-geothermal-developer-in-germany/",
+    "title": "Cindrigo completes acquisition of geothermal developer in Germany",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-11T16:12:15+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A UK company called Cindrigo has completed its purchase of a German geothermal developer, gaining full control of three geothermal projects in the Upper Rhine Valley region. These projects aim to extract heat from deep underground rock to generate power and heating for communities, with potential to also extract lithium as a byproduct. The company plans to start drilling its most advanced project, called Eich, in 2027 and has secured government funding and is arranging financing for the development.",
+    "key_figures": [
+      "125 km² license area coverage",
+      "400 MW potential district heating and power generation capacity",
+      "157.8 MW estimated exploitable geothermal energy at Eich",
+      "7,230 tonnes per annum lithium carbonate equivalent production estimate",
+      "50% increase in earlier energy potential estimates",
+      "EUR 2 million maximum grant per license",
+      "EUR 25 million project financing per project",
+      "70% of on-surface construction costs deferred post-commissioning",
+      "2027 drilling start target"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_2f75fad4b3"
+  },
+  "https://www.thinkgeoenergy.com/elemental-energies-appointed-well-operator-for-cross-lanes-geothermal-lithium-project/": {
+    "id": "e7b373e5d8a7",
+    "url": "https://www.thinkgeoenergy.com/elemental-energies-appointed-well-operator-for-cross-lanes-geothermal-lithium-project/",
+    "title": "Elemental Energies appointed Well Operator for Cross Lanes geothermal lithium project",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-11T12:50:34+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Elemental Energies has been hired to manage the well operations for Cornish Lithium's Cross Lanes project in Cornwall, which aims to extract lithium (a mineral used in batteries) from hot underground rocks. The company will oversee the drilling and testing of wells, working with other specialist contractors to develop what could become a network of geothermal facilities that extract both heat energy and lithium from beneath Cornwall.",
+    "key_figures": [],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_e7b373e5d8"
+  },
+  "https://www.thinkgeoenergy.com/geothermal-research-well-drilled-in-canoves-i-samalus-in-catalonia-spain/": {
+    "id": "17d7c4332236",
+    "url": "https://www.thinkgeoenergy.com/geothermal-research-well-drilled-in-canoves-i-samalus-in-catalonia-spain/",
+    "title": "Geothermal research well drilled in Cànoves i Samalús in Catalonia, Spain",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-10T15:16:19+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Scientists in Catalonia, Spain have drilled a research well to study deep geothermal energy potential—the heat stored in rock layers far underground. They completed the first phase by drilling down 435 meters and collecting rock samples, with plans to install temperature and pressure sensors that will continuously monitor conditions and send data back to researchers through 2027. This study site was chosen because it sits above an area where unusually hot rock was previously detected, meaning they don't need to drill as deep to reach useful geothermal resources.",
+    "key_figures": [
+      "435 meters drilling depth",
+      "research continuing until end of 2027"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "sensors",
+      "subsurface mapping"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_17d7c43322"
+  },
+  "https://www.thinkgeoenergy.com/ormat-offers-600-million-in-public-shares-to-support-geothermal-acquisitions-and-growth/": {
+    "id": "660ba3d22726",
+    "url": "https://www.thinkgeoenergy.com/ormat-offers-600-million-in-public-shares-to-support-geothermal-acquisitions-and-growth/",
+    "title": "Ormat offers $600 million in public shares to support geothermal acquisitions and growth",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-09T15:56:38+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Ormat Technologies, a major geothermal company, is raising $600 million by selling shares to the public to fund acquisitions and growth. The company recently agreed to buy the Coso geothermal power complex in California—which uses heat from deep underground rock to generate electricity—along with battery storage projects, for a base price of $290 million for the geothermal assets. The fundraising will help Ormat expand its geothermal operations and potentially develop enhanced geothermal systems (EGS), a newer technology that creates artificial reservoirs in superhot rock.",
+    "key_figures": [
+      "$600 million public offering size",
+      "7,117,438 shares at $84.30 per share",
+      "$290 million Coso geothermal purchase price",
+      "$50 million battery storage purchase price",
+      "$215 million payable at closing for geothermal",
+      "$25 million annual installments for three years",
+      "$200,000 per MW contingent EGS payment",
+      "$875 million convertible notes offering (earlier)",
+      "$1 billion aggregate principal amount (convertible notes final)"
+    ],
+    "keywords": [
+      "funding",
+      "well construction"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_660ba3d227"
+  },
+  "https://www.thinkgeoenergy.com/drilling-to-commence-soon-for-second-doublet-of-afk-geothermal-heating-project-in-germany/": {
+    "id": "847bd78cf12b",
+    "url": "https://www.thinkgeoenergy.com/drilling-to-commence-soon-for-second-doublet-of-afk-geothermal-heating-project-in-germany/",
+    "title": "Drilling to commence soon for second doublet of AFK geothermal heating project in Germany",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-08T17:30:23+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A German heating company is preparing to drill a second pair of wells (called a doublet—two connected boreholes that circulate water through hot rock underground) to expand its geothermal heating system serving three municipalities near Munich. Drilling is expected to begin in mid-December 2026 and reach about 2,700 meters deep, with the new system operational by 2028, allowing the company to reduce its dependence on natural gas for heating and provide backup security to the existing system.",
+    "key_figures": [
+      "2,700 meters drilling depth",
+      "1,600 customers currently served",
+      "EUR 5 million shareholder contribution",
+      "EUR 100 million company balance sheet",
+      "2028 commissioning target",
+      "2040 renewable energy deadline"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_847bd78cf1"
+  },
+  "https://www.thinkgeoenergy.com/spanish-delegation-visits-the-geothermal-drilling-site-in-tenerife/": {
+    "id": "af17b302bb19",
+    "url": "https://www.thinkgeoenergy.com/spanish-delegation-visits-the-geothermal-drilling-site-in-tenerife/",
+    "title": "Spanish delegation visits the geothermal drilling site in Tenerife",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-08T14:37:59+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Spanish government officials visited a geothermal drilling project in Tenerife to see progress on exploring heat from deep underground rock. The first exploratory well has drilled over 2,800 meters deep and found hot fluids around 150°C (a temperature hot enough to potentially generate electricity), with a second well already underway. The project aims to determine if there's enough heat and water circulation in the underground rock formations to make geothermal energy production practical for the region.",
+    "key_figures": [
+      "2,800 meters drilling depth (first well)",
+      "3,000 meters well length (first well)",
+      "150°C fluid temperature",
+      "30 bar pressure",
+      "1,000 meters depth (second well)",
+      "12 meters distance between wells",
+      "three exploratory boreholes total"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_af17b302bb"
+  },
+  "https://www.thinkgeoenergy.com/feasibility-study-reinforces-anew-commerciability-of-lithium-de-france-geothermal-lithium-project/": {
+    "id": "fdb5d3d97c80",
+    "url": "https://www.thinkgeoenergy.com/feasibility-study-reinforces-anew-commerciability-of-lithium-de-france-geothermal-lithium-project/",
+    "title": "Feasibility study reinforces anew commerciability of Lithium de France geothermal lithium project",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-08T11:30:56+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A French company called Lithium de France completed a detailed feasibility study showing their geothermal lithium project is commercially viable. The project will extract hot, mineral-rich water from deep underground (called brine) to produce both renewable heat and lithium carbonate (a material used in electric vehicle batteries) over 30+ years, with production expected to start in 2028.",
+    "key_figures": [
+      "26 million tons inferred lithium carbonate resource",
+      "27 kt lithium carbonate production annually at peak",
+      "2.7 TWh geothermal heat per year",
+      "800,000 electric vehicles worth of lithium supply annually",
+      "25 kt lithium carbonate in Renault supply agreement",
+      "1.9 kt initial production capacity",
+      "€950 million net present value",
+      "16.2% project internal rate of return",
+      "70% lower carbon footprint than market average",
+      "50% water consumption vs. spodumene lithium production"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_fdb5d3d97c"
+  },
+  "https://www.thinkgeoenergy.com/telura-rethinking-geothermal-drilling-with-electric-impulse-technology/": {
+    "id": "b643e7543acb",
+    "url": "https://www.thinkgeoenergy.com/telura-rethinking-geothermal-drilling-with-electric-impulse-technology/",
+    "title": "Telura – Rethinking geothermal drilling with electric impulse technology",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-07T20:40:35+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A German startup called Telura is developing a new drilling method that uses high-voltage electrical pulses instead of traditional rotating drill bits to break through hard rock. The technology works by sending rapid electrical energy into rock, which creates pressure waves that fracture the rock along its natural grain boundaries—a process that uses significantly less energy (below 350 MJ/m³) compared to conventional drilling methods (around 2000 MJ/m³). This approach could make geothermal drilling cheaper and simpler by eliminating the need for heavy rotating equipment, and the company plans to test it in a real-world field trial in Germany in early 2027.",
+    "key_figures": [
+      "100 Hz target frequency",
+      "2 pulses per second demonstration rate",
+      "400 electrical pulses in 3 minutes",
+      "100 nanoseconds pulse rise time",
+      "1 meter drilling depth in lab tests",
+      "350 MJ/m³ specific energy (Telura prototype)",
+      "2000 MJ/m³ specific energy (conventional drill bits)",
+      "tens of thousands MJ/m³ (melt/vaporize/spall technologies)",
+      "30-50 kW downhole power requirement",
+      "2,000 metres target drill bit lifespan",
+      "Q1 2027 field trial planned"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "materials",
+      "sensors",
+      "electronics"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_b643e7543a"
+  },
+  "https://www.thinkgeoenergy.com/request-for-eoi-consultancy-services-for-10-mw-geothermal-power-project-in-aluto-ethiopia/": {
+    "id": "925f2b41baac",
+    "url": "https://www.thinkgeoenergy.com/request-for-eoi-consultancy-services-for-10-mw-geothermal-power-project-in-aluto-ethiopia/",
+    "title": "Request for EOI – Consultancy services for 10-MW geothermal power project in Aluto, Ethiopia",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-07T17:10:03+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Ethiopia's national power company is seeking consultants to help build a 10-megawatt geothermal power plant at Aluto Caldera, which uses heat from deep underground rock to generate electricity. The project will use four existing wells and include a system to capture and purify carbon dioxide as a byproduct. Consultants will handle the design phase and supervise construction, with applications due by December 2026.",
+    "key_figures": [
+      "10 MW plant capacity",
+      "four northern wells",
+      "20-year lifecycle simulations",
+      "six of ten deep wells tested",
+      "up to 25 MW production capacity",
+      "12-month Defect Notification Period",
+      "1-year operation/reservoir monitoring"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_925f2b41ba"
+  },
+  "https://www.thinkgeoenergy.com/ormat-and-oriah-sign-join-development-agreement-for-enhanced-geothermal-in-western-us/": {
+    "id": "8efe3b978f9b",
+    "url": "https://www.thinkgeoenergy.com/ormat-and-oriah-sign-join-development-agreement-for-enhanced-geothermal-in-western-us/",
+    "title": "Ormat and Oriah sign join development agreement for Enhanced Geothermal in western US",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-07T13:12:24+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Two companies have partnered to develop Enhanced Geothermal Systems (EGS)—a technology that creates artificial geothermal reservoirs in superhot rock underground by fracturing it—across Idaho and Oregon. The deal gives one company exclusive rights to evaluate about 185,000 acres of land and the option to develop up to 20,000 acres, potentially building up to two power plants with a combined capacity of 1 gigawatt (a unit of electrical power). The partnership also plans to build data centers next to these geothermal power plants to use the reliable, clean electricity they generate.",
+    "key_figures": [
+      "185,000 acres available for evaluation",
+      "20,000 acres option for development",
+      "1 GW aggregate generating capacity",
+      "100 MW EGS capacity target by 2030-2031",
+      "1 GW EGS capacity target by 2033-2035"
+    ],
+    "keywords": [
+      "drilling",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_8efe3b978f"
+  },
+  "https://www.thinkgeoenergy.com/terrawave-raises-22m-to-fund-laser-drilling-technology-for-geothermal/": {
+    "id": "8a5678a2753f",
+    "url": "https://www.thinkgeoenergy.com/terrawave-raises-22m-to-fund-laser-drilling-technology-for-geothermal/",
+    "title": "TerraWave raises $22M to fund laser drilling technology for geothermal",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-07T08:33:00+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "TerraWave Energy, a startup developing laser-based drilling technology, has raised $22 million in funding and successfully drilled through hard rock using a laser beam for the first time. The company's laser drilling method is designed to make it much cheaper and faster to drill deep wells to access superhot rock geothermal resources, potentially enabling geothermal energy production in many more locations than current drilling methods allow.",
+    "key_figures": [
+      "$22 million funding raised",
+      "450°C target temperature",
+      "1 meter vertical bore drilled",
+      "47.5 meters per hour drilling speed",
+      "1 kilometer per day drilling speed",
+      "20 times lower drilling costs target"
+    ],
+    "keywords": [
+      "drilling",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_8a5678a275"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0960148126016277?dgcid=rss_sd_all": {
+    "id": "391826af8916",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0960148126016277?dgcid=rss_sd_all",
+    "title": "Multi-criteria evaluation of water, sCO<sub>2</sub>, hydrogen, and R152a for a single-well coaxial closed-loop geothermal system in a vapor-dominated and high-enthalpy reservoir",
+    "source": "Renewable Energy (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-12",
+    "plain_summary": "Researchers compared different fluids (water, sCO2 which is carbon dioxide compressed to a liquid-like state, hydrogen, and R152a which is a refrigerant) to use in a single well coaxial closed-loop system—a setup where fluid circulates down and back up through concentric pipes to extract heat from very hot, high-energy underground rock. The study evaluated which fluid works best for superhot rock geothermal systems in areas where steam naturally occurs underground.",
+    "key_figures": [],
+    "keywords": [
+      "well construction",
+      "subsurface mapping"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_391826af89"
+  },
+  "https://www.thinkgeoenergy.com/pertamina-partners-with-local-ict-company-for-geothermal-powered-data-center-pilot/": {
+    "id": "b50fc0125979",
+    "url": "https://www.thinkgeoenergy.com/pertamina-partners-with-local-ict-company-for-geothermal-powered-data-center-pilot/",
+    "title": "Pertamina partners with local ICT company for geothermal-powered data center pilot",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-10T08:34:47+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "An Indonesian geothermal energy company (PGEO) is partnering with a technology firm to study whether they can power a data center using heat from the Earth. The pilot project would require 5 megawatts of electricity (a measure of power) and would be supplied by an existing geothermal plant in West Java, with the data center storing and processing information for the Pertamina oil and gas company.",
+    "key_figures": [
+      "5 MW energy requirement"
+    ],
+    "keywords": [
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_b50fc01259"
+  },
+  "https://www.thinkgeoenergy.com/twelve-companies-control-61-of-us-federal-geothermal-land/": {
+    "id": "2ad506730528",
+    "url": "https://www.thinkgeoenergy.com/twelve-companies-control-61-of-us-federal-geothermal-land/",
+    "title": "Twelve companies control 61% of US federal geothermal land",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-09T18:07:09+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A dozen companies now own or control the majority of federal land in the western US that's leased for geothermal energy development—the process of extracting heat from deep underground rock to generate electricity. The analysis found that about one-third of these leases are held by anonymous entities, making it unclear who actually benefits from these public lands. Most of this leased land is concentrated in Nevada, and there's been a surge in new leases granted in 2024 and 2025, suggesting growing interest in geothermal development.",
+    "key_figures": [
+      "880 active geothermal leases",
+      "2.24 million acres total leased",
+      "61% controlled by twelve companies",
+      "341,000 acres held by Ormat",
+      "348,000 acres held by Fervo",
+      "181,000 acres held by Invenergy",
+      "723,000 acres with non-public ownership",
+      "1.26 million acres acquired in 2024 or later",
+      "88 leases in production",
+      "$57.8 million in bonus bids in 2026",
+      "$110 average price per acre"
+    ],
+    "keywords": [
+      "funding",
+      "legislation"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_2ad5067305"
+  },
+  "https://www.thinkgeoenergy.com/philippines-publishes-implementation-guidelines-for-geothermal-derisking-facility/": {
+    "id": "06c94a61d97b",
+    "url": "https://www.thinkgeoenergy.com/philippines-publishes-implementation-guidelines-for-geothermal-derisking-facility/",
+    "title": "Philippines publishes implementation guidelines for geothermal derisking facility",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-09T11:30:10+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "The Philippines has launched a new funding program called the Philippine Geothermal Resource Derisking Facility to help companies explore geothermal energy (heat from deep underground rock). The program provides loans that can be converted to grants if drilling efforts are unsuccessful, and covers 50% of exploration costs including drilling wells and site testing. The country aims to increase its geothermal power capacity to 2,420 megawatts by 2030.",
+    "key_figures": [
+      "2420 MW installed capacity target by 2030",
+      "2980 MW installed capacity target by 2040",
+      "3 exploration wells ceiling per project",
+      "50% of eligible expenditures covered by facility",
+      "6 year loan tenor"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding",
+      "legislation"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_06c94a61d9"
+  },
+  "https://www.thinkgeoenergy.com/engineering-company-invests-in-furusato-to-support-geothermal-projects-in-japan/": {
+    "id": "1a3e38fefb9e",
+    "url": "https://www.thinkgeoenergy.com/engineering-company-invests-in-furusato-to-support-geothermal-projects-in-japan/",
+    "title": "Engineering company invests in Furusato to support geothermal projects in Japan",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-08T15:54:43+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A major Japanese engineering company called Kraftia has invested in Furusato Thermal Power, a geothermal energy developer, to expand geothermal power plant projects in Japan. Geothermal power plants generate electricity by tapping heat from beneath the Earth's surface. The partnership combines Kraftia's construction and project management skills with Furusato's experience operating geothermal facilities, with a goal of developing more geothermal projects while supporting local communities.",
+    "key_figures": [
+      "550 MW total renewable energy capacity (Kraftia's existing projects)",
+      "4.95 MW Waita No. 2 plant capacity",
+      "1.995 MW Waita No. 1 plant capacity",
+      "2015 Waita No. 1 start date"
+    ],
+    "keywords": [
+      "funding",
+      "well construction"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_1a3e38fefb"
+  },
+  "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion": {
+    "id": "4753712ced85",
+    "url": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion",
+    "title": "First-of-a-kind geothermal heating network to expand in Massachusetts",
+    "source": "Canary Media",
+    "published": "2026-12-10T23:13:00+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "A geothermal heating network in Framingham, Massachusetts—which uses heat from beneath the earth's surface to warm buildings—performed well during its first winter and proved popular with customers. The utility company Eversource and nonprofit HEET have now gotten approval to expand this innovative system to serve more homes and businesses in the area.",
+    "key_figures": [],
+    "keywords": [
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_4753712ced"
+  },
+  "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah": {
+    "id": "942421dcad3a",
+    "url": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
+    "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
+    "source": "Canary Media",
+    "published": "2026-12-09T08:30:00+00:00",
+    "date_added": "2026-12-12",
+    "plain_summary": "Rural southern Utah is becoming a hub for renewable energy development, with solar panels and wind turbines being installed across desert valleys. The region's geography and climate are making it an attractive location for clean energy projects, including emerging geothermal technologies that tap into heat from deep underground rock formations.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_942421dcad"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003263?dgcid=rss_sd_all": {
+    "id": "246642693444",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003263?dgcid=rss_sd_all",
+    "title": "Geological and magmatic evolution of the Karaha–Telaga Bodas Volcanic Complex: Implications for geothermal exploration in an across-arc volcanic setting",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-12",
+    "plain_summary": "Scientists studied the geology and volcanic history of the Karaha–Telaga Bodas volcanic region to understand how it formed and what that tells us about finding geothermal resources (heat from within the Earth). By analyzing the volcanic rocks and structures in this area, which sits in an unusual position across a volcanic arc (a curved chain of volcanoes), the researchers identified features that could help predict where geothermal energy deposits are most likely to be found.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_2466426934"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003287?dgcid=rss_sd_all": {
+    "id": "550857dd24bc",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003287?dgcid=rss_sd_all",
+    "title": "Integrated geothermal examination of Bahariya oasis, Egypt: insights derived from deep wells, structural, radiometric, and remote sensing data",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-12",
+    "plain_summary": "Researchers studied the Bahariya oasis in Egypt using multiple investigation methods including deep drilling boreholes (holes drilled deep underground to extract information), structural geology analysis, radioactive dating techniques, and satellite imagery. Their combined approach gathered data about the underground rock formations and thermal properties in the region to better understand geothermal potential.",
+    "key_figures": [],
+    "keywords": [
+      "drilling",
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_550857dd24"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003251?dgcid=rss_sd_all": {
+    "id": "d86cedd17d08",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003251?dgcid=rss_sd_all",
+    "title": "New insights into Mesozoic basement of the Podhale Basin (southern Poland) from the Białka Tatrzańska GT-2 geothermal borehole: Evidence from well logging and petrophysical data",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-12",
+    "plain_summary": "Scientists studied rock layers deep underground in Poland using a geothermal well (a borehole drilled to access heat from the Earth) to better understand the geology below the Podhale Basin. They analyzed well logging data (measurements taken during drilling that reveal properties of rocks at different depths) and petrophysical information (characteristics of rocks that affect how fluids move through them) from a borehole called Białka Tatrzańska GT-2 to learn about ancient rock formations from the Mesozoic era.",
+    "key_figures": [],
+    "keywords": [
+      "well construction",
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_d86cedd17d"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0377027326002659?dgcid=rss_sd_all": {
+    "id": "e918acdba543",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377027326002659?dgcid=rss_sd_all",
+    "title": "Spatial variability in seismic anisotropy in the neighbourhood of Askja volcano, Iceland, reveals stress-driven dilatancy anisotropy",
+    "source": "J. Volcanology & Geothermal Research (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-12",
+    "plain_summary": "Scientists studied how seismic waves (vibrations that travel through rock) behave differently in various directions around Askja volcano in Iceland. They found that the stress (pressure) in the rock and tiny cracks forming in it create patterns in how these waves move through the ground, which helps us understand what's happening underground in geothermal areas.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_e918acdba5"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0377027326002556?dgcid=rss_sd_all": {
+    "id": "8a6cf4028e8f",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377027326002556?dgcid=rss_sd_all",
+    "title": "A burst of silicic volcanism in the central Oregon Cascades: An updated chronology of the Tumalo volcanic center",
+    "source": "J. Volcanology & Geothermal Research (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-12",
+    "plain_summary": "Scientists have created an updated timeline of volcanic activity at Tumalo in central Oregon, documenting when different eruptions occurred at this volcanic center. This research helps geothermal energy researchers better understand the underground rock formations and thermal (heat) conditions in volcanic regions that could be used for superhot rock geothermal energy projects.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_8a6cf4028e"
   }
 }
