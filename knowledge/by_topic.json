@@ -346,7 +346,23 @@
     "8efe3b978f9b",
     "8a5678a2753f",
     "06c94a61d97b",
-    "550857dd24bc"
+    "550857dd24bc",
+    "be36cbc66528",
+    "30cc9bda4e14",
+    "f60461e1a159",
+    "876d0068bd1b",
+    "f8daf778a005",
+    "63fe0e527b4e",
+    "86a4d2bec09f",
+    "08b7313e0d91",
+    "cebd646e54f1",
+    "6fa0cfeaecd5",
+    "34de9a445fcb",
+    "7426842b0626",
+    "ee7e4501d9a4",
+    "55c02c0f4d29",
+    "603f28ea46e0",
+    "dc00c451aa52"
   ],
   "well construction": [
     "1272fa965727",
@@ -627,7 +643,23 @@
     "391826af8916",
     "06c94a61d97b",
     "1a3e38fefb9e",
-    "d86cedd17d08"
+    "d86cedd17d08",
+    "be36cbc66528",
+    "f60461e1a159",
+    "f8daf778a005",
+    "63fe0e527b4e",
+    "86a4d2bec09f",
+    "cebd646e54f1",
+    "6fa0cfeaecd5",
+    "34de9a445fcb",
+    "3ccca31f40f1",
+    "ee7e4501d9a4",
+    "55c02c0f4d29",
+    "ea2f5bebd5e4",
+    "603f28ea46e0",
+    "526da798a9c5",
+    "dc00c451aa52",
+    "be40b0eeebd1"
   ],
   "New geothermal projects": [
     "33cd8ca46ea2",
@@ -988,7 +1020,22 @@
     "550857dd24bc",
     "d86cedd17d08",
     "e918acdba543",
-    "8a6cf4028e8f"
+    "8a6cf4028e8f",
+    "86a4d2bec09f",
+    "08b7313e0d91",
+    "cebd646e54f1",
+    "6fa0cfeaecd5",
+    "5c7fd2bcd1cd",
+    "7426842b0626",
+    "ee7e4501d9a4",
+    "55c02c0f4d29",
+    "603f28ea46e0",
+    "526da798a9c5",
+    "dc00c451aa52",
+    "6c81c87fd57a",
+    "d793e79bfa7d",
+    "d61c073d7c99",
+    "be40b0eeebd1"
   ],
   "legislation": [
     "55072d4b9fd3",
@@ -1081,7 +1128,8 @@
     "8c0418d7f392",
     "fd3be0576bd1",
     "2ad506730528",
-    "06c94a61d97b"
+    "06c94a61d97b",
+    "34de9a445fcb"
   ],
   "funding": [
     "3b10808d4572",
@@ -1393,7 +1441,26 @@
     "2ad506730528",
     "06c94a61d97b",
     "1a3e38fefb9e",
-    "4753712ced85"
+    "4753712ced85",
+    "be36cbc66528",
+    "30cc9bda4e14",
+    "f60461e1a159",
+    "876d0068bd1b",
+    "f8daf778a005",
+    "63fe0e527b4e",
+    "86a4d2bec09f",
+    "cebd646e54f1",
+    "6fa0cfeaecd5",
+    "f3e863ef08fe",
+    "34de9a445fcb",
+    "5c7fd2bcd1cd",
+    "3ccca31f40f1",
+    "dd8ee8d14fa4",
+    "55c02c0f4d29",
+    "ea2f5bebd5e4",
+    "526da798a9c5",
+    "dc00c451aa52",
+    "9206808f78fd"
   ],
   "materials": [
     "775f8fb223c6",
@@ -1458,7 +1525,10 @@
     "970015bcd813",
     "06bfad5704db",
     "ff7952c89e85",
-    "b643e7543acb"
+    "b643e7543acb",
+    "30cc9bda4e14",
+    "f8daf778a005",
+    "3ccca31f40f1"
   ],
   "sensors": [
     "455bb5bb4a94",
@@ -1497,7 +1567,11 @@
     "970015bcd813",
     "9a0858d6f06c",
     "17d7c4332236",
-    "b643e7543acb"
+    "b643e7543acb",
+    "08b7313e0d91",
+    "6fa0cfeaecd5",
+    "7426842b0626",
+    "603f28ea46e0"
   ],
   "electronics": [
     "b23281698111",
@@ -1510,6 +1584,8 @@
     "985efc47e9bd",
     "02eba83b57dd",
     "3a6b4c2957e8",
-    "b643e7543acb"
+    "b643e7543acb",
+    "f8daf778a005",
+    "3ccca31f40f1"
   ]
 }

@@ -13263,5 +13263,616 @@
     "relevance": "medium",
     "highlight": false,
     "cluster_id": "c_8a6cf4028e"
+  },
+  "https://www.thinkgeoenergy.com/rodatherm-reports-startup-of-underground-waterless-geothermal-system-in-utah/": {
+    "id": "be36cbc66528",
+    "url": "https://www.thinkgeoenergy.com/rodatherm-reports-startup-of-underground-waterless-geothermal-system-in-utah/",
+    "title": "Rodatherm reports startup of closed-loop waterless geothermal system in Utah",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-18T17:01:05+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Rodatherm Energy has successfully started up a closed-loop geothermal system near Milford, Utah that uses an organic refrigerant (a heat-transfer fluid) instead of water to extract heat from deep underground rock. The system circulates this refrigerant through pressurized steel pipes down to about 9,000 feet, where it absorbs natural heat and returns to the surface to drive a turbine that generates electricity. This waterless approach is significant because it reduces operating costs and maintenance complexity compared to conventional geothermal plants, and the company plans to generate power from the system by early 2027.",
+    "key_figures": [
+      "9,000 feet drilling depth",
+      "325°F temperature recorded during drilling",
+      "$38 million Series A funding",
+      "$8 million grant from Emissions Reduction Alberta"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_be36cbc665"
+  },
+  "https://www.thinkgeoenergy.com/geothermal-venture-capital-finds-a-new-stage-at-the-drop/": {
+    "id": "30cc9bda4e14",
+    "url": "https://www.thinkgeoenergy.com/geothermal-venture-capital-finds-a-new-stage-at-the-drop/",
+    "title": "Geothermal venture capital finds a new stage at The Drop",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-17T17:28:27+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Geothermal energy investors are increasingly appearing at mainstream climate technology conferences, suggesting growing interest in the sector. At The Drop festival in Sweden, investors noted a shift toward funding technology companies that make geothermal drilling and equipment cheaper and more reliable, rather than focusing on land ownership. A key challenge remains: there's currently no clear financial pathway for geothermal projects to move from early-stage venture capital funding to large-scale infrastructure investment.",
+    "key_figures": [
+      "$2 billion raised by Fervo Energy in May IPO",
+      "$10 billion market value on Fervo's first trading day",
+      "$3 billion raised by next-generation geothermal in 2026 year-to-date",
+      "500 MW or more project target",
+      "2 TW total capacity target within 20 years",
+      "7-8 years expected waiting lists for surface equipment"
+    ],
+    "keywords": [
+      "drilling",
+      "funding",
+      "materials"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_30cc9bda4e"
+  },
+  "https://www.thinkgeoenergy.com/xgs-energy-commences-drilling-of-exploratory-geothermal-well-in-new-mexico/": {
+    "id": "f60461e1a159",
+    "url": "https://www.thinkgeoenergy.com/xgs-energy-commences-drilling-of-exploratory-geothermal-well-in-new-mexico/",
+    "title": "XGS Energy commences drilling of exploratory geothermal well in New Mexico",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-17T14:00:55+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A company called XGS Energy has begun drilling an exploratory well in New Mexico as part of a plan to build a large geothermal power plant (a facility that generates electricity from heat deep underground). The initial test well will go down 7,500 feet to check if there are viable geothermal resources, and if successful, the company plans to drill deeper wells reaching over 20,000 feet. The full project aims to produce 150 megawatts of power for Meta's data center, with operations expected to begin by 2030.",
+    "key_figures": [
+      "150-MW plant capacity",
+      "7,500 feet exploratory well depth",
+      "20,000 feet planned well depth",
+      "2,286 meters exploratory well depth (metric equivalent)",
+      "6,000 meters planned well depth (metric equivalent)"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_f60461e1a1"
+  },
+  "https://www.thinkgeoenergy.com/fervo-receives-4-8b-conditional-loan-commitment-from-us-doe-for-cape-station-geothermal-project/": {
+    "id": "876d0068bd1b",
+    "url": "https://www.thinkgeoenergy.com/fervo-receives-4-8b-conditional-loan-commitment-from-us-doe-for-cape-station-geothermal-project/",
+    "title": "Fervo receives $4.8B conditional loan commitment from US DOE for Cape Station geothermal project",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-16T15:11:16+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Fervo Energy has received a conditional commitment for a $4.8 billion loan from the U.S. Department of Energy to develop and expand its Cape Station project in Utah, which uses enhanced geothermal systems (a technology that creates artificial reservoirs in hot rock deep underground to generate electricity). This is the largest government financing ever committed to geothermal energy and will support building 400 megawatts of initial capacity with a potential 600-megawatt expansion. The loan comes with significantly lower interest rates than commercial financing, signaling strong government confidence in this emerging energy technology.",
+    "key_figures": [
+      "$4.8 billion total loan commitment",
+      "$4.3 billion for eligible project costs",
+      "$500 million for capitalized interest during construction",
+      "400 MW initial development phase",
+      "600 MW expansion phase",
+      "33 MW first GeoBlock operational",
+      "66 MW expected by year-end",
+      "$1.9 billion first tranche (Phase 400)",
+      "$2.9 billion second tranche (Phase 600)",
+      "52.5 basis points interest premium",
+      "$421 million commercial financing package"
+    ],
+    "keywords": [
+      "funding",
+      "drilling"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_17a74f8450"
+  },
+  "https://www.thinkgeoenergy.com/terraferno-raises-cad-15-5-million-to-develop-next-generation-geothermal-completions-technologies/": {
+    "id": "f8daf778a005",
+    "url": "https://www.thinkgeoenergy.com/terraferno-raises-cad-15-5-million-to-develop-next-generation-geothermal-completions-technologies/",
+    "title": "TerraFerno raises CAD 15.5 million to develop next-generation geothermal completions technologies",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-15T17:57:49+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "TerraFerno, a Canadian company, raised CAD 15.5 million to develop specialized completion technologies—the equipment installed in geothermal wells after drilling to control fluid flow and extract energy. While drilling technology has advanced rapidly, geothermal completions (the systems that keep wells producing) lag behind oil and gas technology by about 15 years, especially at the extreme temperatures (up to 500°C) where superhot rock geothermal works best. TerraFerno's goal is to create high-temperature materials, electronics, and fluid management systems that oil and gas tools cannot handle, allowing geothermal wells to produce more energy reliably and cost-effectively.",
+    "key_figures": [
+      "CAD 15.5 million funding raised",
+      "500°C operating temperature target",
+      "200°C upper limit for oil and gas technologies",
+      "15-year technology gap in completions",
+      "More than 50% reduction in levelized cost of energy (per independent modeling)"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "materials",
+      "electronics",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_5b325e052f"
+  },
+  "https://www.thinkgeoenergy.com/slb-to-provide-well-services-for-closed-loop-geothermal-demonstration-project-in-aalborg-denmark/": {
+    "id": "63fe0e527b4e",
+    "url": "https://www.thinkgeoenergy.com/slb-to-provide-well-services-for-closed-loop-geothermal-demonstration-project-in-aalborg-denmark/",
+    "title": "SLB to provide well services for closed-loop geothermal demonstration project in Aalborg, Denmark",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-15T17:33:59+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A company called Green Therma is partnering with drilling services provider SLB to build a large-scale demonstration project in Denmark using a closed-loop geothermal system (a sealed underground loop that extracts heat from hot rock without circulating fluid through the ground). The project will involve drilling a very deep well—approximately 7 kilometers total length, going down 4 kilometers vertically and then extending 3 kilometers horizontally—to reach superhot rock and extract heat for district heating. This demonstration aims to show that geothermal heat production can work reliably and affordably in locations where it has traditionally been difficult to develop.",
+    "key_figures": [
+      "7 kilometers total well length",
+      "4 kilometers vertical depth",
+      "3 kilometers horizontal extension",
+      "DKK 84 million (USD 13 million) grant",
+      "30-year heat offtake agreement",
+      "January 2027 drilling start date"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_63fe0e527b"
+  },
+  "https://www.thinkgeoenergy.com/medium-deep-geothermal-is-the-bridge-we-keep-overlooking/": {
+    "id": "86a4d2bec09f",
+    "url": "https://www.thinkgeoenergy.com/medium-deep-geothermal-is-the-bridge-we-keep-overlooking/",
+    "title": "Medium-deep geothermal is the bridge we keep overlooking",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-15T14:20:03+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Medium-deep geothermal systems (wells drilled 500 meters to 2 kilometers deep) offer a practical middle ground between massive deep geothermal projects and small backyard heat pump systems. QHeat, a Finnish company, has successfully built these systems to heat apartment blocks and other buildings by circulating water from underground through heat pumps (machines that transfer heat efficiently), requiring minimal surface space and no large district heating networks. This approach makes geothermal heating feasible for cities and developers where land is limited or utility-scale projects aren't practical.",
+    "key_figures": [
+      "1,470 m deepest well depth",
+      "250 apartments heated at Finnoo site",
+      "14,000 m² floor space served",
+      "three coaxial wells at Finnoo site",
+      "25 to 45 °C network temperature",
+      "2 GWh per year heat output",
+      "350 t CO2 avoided per year",
+      "EUR 3.3 million capital loan from Climate Fund",
+      "17,000 residents planned for Finnoo by 2030",
+      "80 boreholes of 300 m would have been needed with conventional system"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_86a4d2bec0"
+  },
+  "https://www.thinkgeoenergy.com/3d-seismic-survey-to-start-soon-for-geothermal-exploration-in-la-broye-switzerland/": {
+    "id": "08b7313e0d91",
+    "url": "https://www.thinkgeoenergy.com/3d-seismic-survey-to-start-soon-for-geothermal-exploration-in-la-broye-switzerland/",
+    "title": "3D seismic survey to start soon for geothermal exploration in La Broye, Switzerland",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-15T08:19:38+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A large-scale underground imaging survey is beginning in Switzerland to map rock layers and find hot rock deposits suitable for geothermal energy. The survey uses sensors (specialized listening devices) placed on land and in lakes to create detailed 3D pictures of the subsurface geology across 500 square kilometers, helping identify where deep geothermal reservoirs might exist for generating power or supplying heat to the region.",
+    "key_figures": [
+      "500 km² survey area",
+      "66 municipalities covered",
+      "30,000 planned source points",
+      "40,000 sensors",
+      "70,000 receiver locations",
+      "January 2027 survey start date"
+    ],
+    "keywords": [
+      "subsurface mapping",
+      "sensors",
+      "drilling"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_08b7313e0d"
+  },
+  "https://www.thinkgeoenergy.com/exploration-ongoing-to-develop-huu-daha-geothermal-site-to-power-mining-operations-in-indonesia/": {
+    "id": "cebd646e54f1",
+    "url": "https://www.thinkgeoenergy.com/exploration-ongoing-to-develop-huu-daha-geothermal-site-to-power-mining-operations-in-indonesia/",
+    "title": "Hu’u Daha geothermal site in Indonesia being evaluated to power mining operations",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-14T17:57:43+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A mining company in Indonesia is exploring the Hu'u Daha geothermal site, which uses heat from deep underground rock to generate electricity. They plan to build a 60 megawatt power plant (a measure of electricity output) to supply about 15-20% of the energy needed for nearby copper and gold mining operations, which would significantly reduce air pollution from the facility. The company has already spent $17.5 million on initial surveys and testing, including drilling a well nearly 1 kilometer deep to assess the hot rock resource.",
+    "key_figures": [
+      "69 MWe estimated capacity",
+      "60 MWe planned development capacity",
+      "15-20% of mining operational energy needs",
+      "$17.5 million invested in preliminary activities",
+      "922 meters drilling depth"
+    ],
+    "keywords": [
+      "drilling",
+      "subsurface mapping",
+      "funding",
+      "well construction"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_cebd646e54"
+  },
+  "https://www.thinkgeoenergy.com/drilling-of-geothermal-research-well-in-aberdeen-uk-to-start-by-early-2027/": {
+    "id": "6fa0cfeaecd5",
+    "url": "https://www.thinkgeoenergy.com/drilling-of-geothermal-research-well-in-aberdeen-uk-to-start-by-early-2027/",
+    "title": "Drilling of geothermal research well in Aberdeen, UK to start by early 2027",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-14T14:08:20+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A research borehole will be drilled starting in March 2027 at the University of Aberdeen in Scotland to study geothermal potential in the region. The project, funded by UK Research and Innovation, will use specialized equipment including fiber-optic cables (thin glass strands that transmit light and can measure temperature) to monitor underground heat and rock movement over time, helping determine whether geothermal energy could heat buildings across the city.",
+    "key_figures": [
+      "March 2027 drilling start date",
+      "£1 million grant funding",
+      "500 metres target drilling depth"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "sensors",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_6fa0cfeaec"
+  },
+  "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah": {
+    "id": "f3e863ef08fe",
+    "url": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
+    "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+    "source": "Canary Media",
+    "published": "2026-12-16T19:51:00+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Fervo Energy has received a major financial commitment of $4.8 billion from the U.S. Department of Energy to help expand its advanced geothermal power project in Utah. This funding, issued through the DOE's financing office, will support Fervo in building new geothermal facilities that harness heat from deep underground rock formations.",
+    "key_figures": [
+      "$4.8 billion loan commitment",
+      "southwestern Utah location"
+    ],
+    "keywords": [
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_17a74f8450"
+  },
+  "https://dailyenergyinsider.com/news/54788-does-conditional-loan-would-support-fervo-energy-geothermal-project/": {
+    "id": "34de9a445fcb",
+    "url": "https://dailyenergyinsider.com/news/54788-does-conditional-loan-would-support-fervo-energy-geothermal-project/",
+    "title": "DOE’s conditional loan would support Fervo Energy geothermal project",
+    "source": "Daily Energy Insider — Clean Energy",
+    "published": "2026-12-17T13:00:54+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "",
+    "key_figures": [
+      "$4.3 billion conditional loan commitment",
+      "1 gigawatt (GW) generating capacity",
+      "400 megawatts (MW) in first two phases",
+      "600 megawatts (MW) additional potential",
+      "4,000 American jobs supported"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding",
+      "legislation"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_17a74f8450"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003111?dgcid=rss_sd_all": {
+    "id": "5c7fd2bcd1cd",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003111?dgcid=rss_sd_all",
+    "title": "Reservoir quality assessment of Dinantian carbonates (UK) - de-risking deep geothermal development",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-18",
+    "plain_summary": "Researchers studied ancient rock layers called Dinantian carbonates found under the UK to determine whether they would be suitable for deep geothermal energy projects. By assessing the quality of these underground reservoirs (how well they can store and transmit heat), scientists aim to reduce the financial and technical risks involved in developing geothermal systems that tap into superhot rock deep beneath the surface.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_5c7fd2bcd1"
+  },
+  "https://www.geothermalcanada.org/news/2026/12/17/exploring-the-potential-of-geothermal-energy-in-canadas-north": {
+    "id": "7426842b0626",
+    "url": "https://www.geothermalcanada.org/news/2026/12/17/exploring-the-potential-of-geothermal-energy-in-canadas-north",
+    "title": "Exploring the potential of geothermal energy in Canada’s North",
+    "source": "Geothermal Canada",
+    "published": "2026-12-16T18:28:00+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Canadian scientists are investigating how geothermal energy—heat naturally stored in rocks beneath the Earth's surface—could power remote northern communities instead of relying on expensive imported diesel fuel. Researchers are using new technologies like thermal drones and satellite data to find locations where hot water trapped in underground rocks could be extracted for direct heating or electricity generation. The country has particular potential in superhot rock geothermal (extremely hot underground zones over 370°C), where Canada's expertise in drilling technology could make it a world leader in this emerging clean energy field.",
+    "key_figures": [
+      "370 degrees Celsius target temperature for superhot rock geothermal",
+      "1997 start date of research scientist's work at GSC",
+      "2012 year of geothermal potential assessment across Canada",
+      "hundreds of metres thick glacial till cover in some areas"
+    ],
+    "keywords": [
+      "drilling",
+      "subsurface mapping",
+      "sensors"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_7426842b06"
+  },
+  "https://www.geothermalcanada.org/news/2026/12/17/terraferno-raises-cad-155-million-to-develop-next-generation-geothermal-completions-technologies": {
+    "id": "3ccca31f40f1",
+    "url": "https://www.geothermalcanada.org/news/2026/12/17/terraferno-raises-cad-155-million-to-develop-next-generation-geothermal-completions-technologies",
+    "title": "TerraFerno raises CAD 15.5 million to develop next-generation geothermal completions technologies",
+    "source": "Geothermal Canada",
+    "published": "2026-12-15T19:12:00+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "TerraFerno, a Canadian geothermal company, raised CAD 15.5 million to develop specialized equipment called completions (the tools installed in wells after drilling to control fluid flow and production). The company is addressing a critical gap: while drilling technology for superhot rock geothermal has advanced significantly, the equipment managing wells at extreme temperatures up to 500°C hasn't kept pace with oil and gas industry standards. TerraFerno's technology aims to make geothermal wells produce more energy, last longer, and cost less by solving three problems—materials and seals that fail at high temperatures, electronics that can't survive extreme heat, and fluid management systems designed for oil rather than hot water circulation.",
+    "key_figures": [
+      "CAD 15.5 million seed funding",
+      "500°C temperature target",
+      "200°C oil and gas technology limit",
+      "15-year technology gap",
+      "50% reduction in levelized cost of energy (modeled)"
+    ],
+    "keywords": [
+      "well construction",
+      "materials",
+      "electronics",
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_5b325e052f"
+  },
+  "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html": {
+    "id": "dd8ee8d14fa4",
+    "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
+    "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+    "source": "New York Times — Climate & Environment",
+    "published": "2026-12-16T21:01:58+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "The U.S. government is providing major financial support to Fervo Energy, a company developing enhanced geothermal systems (EGS—a technology that creates artificial heat reservoirs by fracturing hot rock underground). The Energy Department is offering up to $4.3 billion in loans to help Fervo construct a geothermal power plant in Utah that will tap into superhot rock deep below the surface.",
+    "key_figures": [
+      "$4.3 billion in loans",
+      "Utah location"
+    ],
+    "keywords": [
+      "funding"
+    ],
+    "relevance": "high",
+    "highlight": true,
+    "cluster_id": "c_17a74f8450"
+  },
+  "https://www.thinkgeoenergy.com/registration-open-sedimentary-geothermal-modeling-workshop-with-leapfrog-energy-24-february-2027/": {
+    "id": "ee7e4501d9a4",
+    "url": "https://www.thinkgeoenergy.com/registration-open-sedimentary-geothermal-modeling-workshop-with-leapfrog-energy-24-february-2027/",
+    "title": "Registration open – Sedimentary geothermal modeling workshop with Leapfrog Energy, 24 February 2027",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-18T15:48:31+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A free training workshop is being offered on February 24, 2027, in Germany to teach geothermal professionals how to build 3D computer models of underground rock layers for sedimentary geothermal projects (geothermal energy projects in layered sedimentary rock formations). Participants will learn to combine different types of underground data—including well logs (measurements from boreholes), seismic surveys (sound-wave imaging of rock layers), and geological maps—into a single unified 3D model that can guide drilling decisions.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping",
+      "well construction",
+      "drilling"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_ee7e4501d9"
+  },
+  "https://www.thinkgeoenergy.com/poland-announces-call-for-projects-for-development-of-known-geothermal-resources/": {
+    "id": "55c02c0f4d29",
+    "url": "https://www.thinkgeoenergy.com/poland-announces-call-for-projects-for-development-of-known-geothermal-resources/",
+    "title": "Poland announces call for projects for development of known geothermal resources",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-17T10:19:15+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Poland is offering money to help develop geothermal energy projects—meaning projects that use heat from underground rocks to generate energy. The government is providing up to 10 million euros to fund activities like building new geothermal heat systems, converting existing exploration wells into production wells (after confirming there's enough usable heat underground), and building the pipelines and infrastructure needed to deliver this energy. This funding is specifically for projects where geothermal resources have already been confirmed, not for initial exploration drilling.",
+    "key_figures": [
+      "EUR 10 million total funding available",
+      "EUR 300,000 to 5 million per project",
+      "65% of eligible project costs subsidized",
+      "Application window: 18 January to 19 April 2027"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "funding",
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_55c02c0f4d"
+  },
+  "https://www.thinkgeoenergy.com/pertamina-and-pln-form-joint-venture-to-develop-new-geothermal-units-in-lahendong-and-ulubelu/": {
+    "id": "ea2f5bebd5e4",
+    "url": "https://www.thinkgeoenergy.com/pertamina-and-pln-form-joint-venture-to-develop-new-geothermal-units-in-lahendong-and-ulubelu/",
+    "title": "Pertamina and PLN form joint venture to develop new geothermal units in Lahendong and Ulubelu",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-16T13:46:47+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Two Indonesian energy companies have partnered to build binary power plants (which use hot geothermal fluid to generate electricity through a secondary working fluid) at two geothermal sites. One plant will produce 15 megawatts of power in Lahendong, and the other will produce 30 megawatts in Ulubelu, with both expected to start operating by the end of 2028. The electricity will be sold to Indonesia's national power company under a 30-year agreement.",
+    "key_figures": [
+      "15 MW Lahendong plant capacity",
+      "30 MW Ulubelu plant capacity",
+      "USD 22.5 million capital injection from Pertamina Geothermal Energy",
+      "December 2028 target commercial operations date",
+      "30-year power purchase agreement",
+      "51% ownership stake for Pertamina Geothermal Energy",
+      "1943 MW total managed capacity",
+      "1 GW target installed capacity by 2030"
+    ],
+    "keywords": [
+      "funding",
+      "well construction"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_ea2f5bebd5"
+  },
+  "https://www.thinkgeoenergy.com/tripartite-agreement-signed-to-restart-geothermal-investigations-in-ladek-zdroj-poland/": {
+    "id": "603f28ea46e0",
+    "url": "https://www.thinkgeoenergy.com/tripartite-agreement-signed-to-restart-geothermal-investigations-in-ladek-zdroj-poland/",
+    "title": "Tripartite agreement signed to restart geothermal investigations in Ladek-Zdroj, Poland",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-16T08:44:48+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Three organizations in Poland have agreed to restart research on a geothermal well (a deep hole drilled into the earth to access hot water and rock) that was drilled five years ago but never used due to concerns about affecting a nearby spa business. Researchers will install fiber optics (thin cables that can measure temperature and flow) into the well to safely monitor how much hot water can be extracted without depleting the spa's thermal water supply. This monitoring project aims to better understand deep geothermal conditions and reduce the financial risk of developing geothermal energy in the region.",
+    "key_figures": [
+      "2500 meters drilling depth",
+      "1700 meters water deposit depth",
+      "58.9 °C temperature at well bottom",
+      "43 °C temperature at wellhead",
+      "60 m³/h flowrate capacity",
+      "September 2018 to June 2019 drilling period"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "sensors"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_603f28ea46"
+  },
+  "https://www.thinkgeoenergy.com/two-geothermal-exploration-permits-in-martinique-transferred-to-albioma/": {
+    "id": "526da798a9c5",
+    "url": "https://www.thinkgeoenergy.com/two-geothermal-exploration-permits-in-martinique-transferred-to-albioma/",
+    "title": "Two geothermal exploration permits in Martinique transferred to Albioma",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-15T17:00:12+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A French energy company called Albioma has taken over two geothermal exploration permits in Martinique, an island in the Caribbean. These permits allow them to study the potential for harnessing heat from deep underground rocks to generate electricity. This move is part of Albioma's larger effort to develop geothermal resources across several French territories, and it's well-timed because the French government recently announced funding to support geothermal exploration projects in these remote island regions.",
+    "key_figures": [],
+    "keywords": [
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_526da798a9"
+  },
+  "https://www.thinkgeoenergy.com/first-deep-geothermal-heating-plant-in-hamburg-germany-starts-operations/": {
+    "id": "dc00c451aa52",
+    "url": "https://www.thinkgeoenergy.com/first-deep-geothermal-heating-plant-in-hamburg-germany-starts-operations/",
+    "title": "First deep geothermal heating plant in Hamburg, Germany starts operations",
+    "source": "ThinkGeoEnergy",
+    "published": "2026-12-14T15:59:07+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Hamburg, Germany has opened its first deep geothermal heating plant, which pumps hot water from 1,400 meters underground and uses heat pumps (machines that increase temperature) to warm it for use in a district heating network serving homes and buildings. The facility draws water at a natural temperature of 48°C from an ancient sandstone layer and boosts it to 75-85°C for heating purposes, with storage tanks helping to manage varying demand throughout the day.",
+    "key_figures": [
+      "1,400 m production well depth",
+      "48°C natural water temperature",
+      "450 m pump installation depth",
+      "8 MW heat pump output",
+      "75-85°C district heating network temperature",
+      "100,000 liters thermal storage capacity",
+      "3,500 kWh heat storage",
+      "75 kW photovoltaic system",
+      "EUR 22.5 million grant",
+      "3,000 m exploratory drilling depth",
+      "6,000 households future supply capacity"
+    ],
+    "keywords": [
+      "drilling",
+      "well construction",
+      "subsurface mapping",
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_dc00c451aa"
+  },
+  "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons": {
+    "id": "6c81c87fd57a",
+    "url": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
+    "title": "What Iceland’s embrace of geothermal energy can teach the US",
+    "source": "Canary Media",
+    "published": "2026-12-16T08:30:00+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "Iceland demonstrates how geothermal energy—heat extracted from deep underground—can power an entire nation. The country's volcanic geology creates natural heat sources near the surface, which Icelanders have learned to tap for heating buildings and generating electricity. This example offers lessons for the United States on developing geothermal resources, though the US would need different techniques since most of its underground heat is located much deeper.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_6c81c87fd5"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003020?dgcid=rss_sd_all": {
+    "id": "d793e79bfa7d",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003020?dgcid=rss_sd_all",
+    "title": "Geothermal potential mapping along the Cameroon volcanic line: A multi-criteria integration of aeromagnetic data, remote sensing, and GIS-based decision framework",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-18",
+    "plain_summary": "Researchers in Cameroon used multiple data sources—including magnetic field measurements from aircraft (aeromagnetic data), satellite imagery (remote sensing), and computer mapping tools (GIS)—to identify locations along a volcanic region where geothermal energy might be extracted from hot rock underground. By combining these different types of information through a systematic decision-making process, they created maps showing which areas have the most potential for geothermal development.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_d793e79bfa"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0375650526003275?dgcid=rss_sd_all": {
+    "id": "d61c073d7c99",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0375650526003275?dgcid=rss_sd_all",
+    "title": "Integrated satellite gravity inversion and geochemical characterization of low- to medium-enthalpy geothermal systems in an old volcanic setting: insights from South Sulawesi, Indonesia",
+    "source": "Geothermics (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-18",
+    "plain_summary": "Researchers used satellite-based gravity measurements (which detect density variations in rock beneath the surface) combined with chemical analysis of hot springs to better understand geothermal systems in an old volcanic region of Indonesia. This approach helps identify where heat and hot water are located underground in areas with moderate temperature resources, providing insights useful for geothermal exploration.",
+    "key_figures": [],
+    "keywords": [
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_d61c073d7c"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0960148126016654?dgcid=rss_sd_all": {
+    "id": "be40b0eeebd1",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0960148126016654?dgcid=rss_sd_all",
+    "title": "Wellfield-driven forced convection for accelerated thermal recharge in U-shaped closed-loop geothermal systems",
+    "source": "Renewable Energy (Elsevier)",
+    "published": null,
+    "date_added": "2026-12-18",
+    "plain_summary": "Researchers have developed a method to speed up the recharge of heat in U-shaped closed-loop geothermal systems (underground pipes that circulate fluid to extract heat from rock) by using a wellfield—multiple connected wells—to force fluid circulation more efficiently. This technique helps thermal energy return to the system faster, potentially making geothermal heating and cooling systems more practical and economical.",
+    "key_figures": [],
+    "keywords": [
+      "well construction",
+      "subsurface mapping"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_be40b0eeeb"
+  },
+  "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1": {
+    "id": "9206808f78fd",
+    "url": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
+    "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
+    "source": "Financial Times — Energy",
+    "published": "2026-12-16T19:38:02+00:00",
+    "date_added": "2026-12-18",
+    "plain_summary": "A US geothermal company called Fervo, which has connections to the energy secretary, received a $5 billion loan extension from the government. The company has faced challenges with investors since going public in May, though it initially had support from the energy secretary's former business.",
+    "key_figures": [
+      "$5 billion loan amount",
+      "May public listing date"
+    ],
+    "keywords": [
+      "funding"
+    ],
+    "relevance": "medium",
+    "highlight": false,
+    "cluster_id": "c_9206808f78"
   }
 }
