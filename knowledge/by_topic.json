@@ -362,7 +362,14 @@
     "ee7e4501d9a4",
     "55c02c0f4d29",
     "603f28ea46e0",
-    "dc00c451aa52"
+    "dc00c451aa52",
+    "fa63be7db3b0",
+    "58630d05cdaa",
+    "676fa67c47d7",
+    "1548ed9e47b7",
+    "f9ff45dc34db",
+    "aa3a9bf28033",
+    "489dcfdab258"
   ],
   "well construction": [
     "1272fa965727",
@@ -659,7 +666,14 @@
     "603f28ea46e0",
     "526da798a9c5",
     "dc00c451aa52",
-    "be40b0eeebd1"
+    "be40b0eeebd1",
+    "fa63be7db3b0",
+    "0c2a99a5318b",
+    "58630d05cdaa",
+    "676fa67c47d7",
+    "d1ac186235da",
+    "f9ff45dc34db",
+    "aa3a9bf28033"
   ],
   "New geothermal projects": [
     "33cd8ca46ea2",
@@ -1035,7 +1049,10 @@
     "6c81c87fd57a",
     "d793e79bfa7d",
     "d61c073d7c99",
-    "be40b0eeebd1"
+    "be40b0eeebd1",
+    "fa63be7db3b0",
+    "0c2a99a5318b",
+    "92a3418b92cb"
   ],
   "legislation": [
     "55072d4b9fd3",
@@ -1460,7 +1477,12 @@
     "ea2f5bebd5e4",
     "526da798a9c5",
     "dc00c451aa52",
-    "9206808f78fd"
+    "9206808f78fd",
+    "676fa67c47d7",
+    "d1ac186235da",
+    "1548ed9e47b7",
+    "f9ff45dc34db",
+    "aa3a9bf28033"
   ],
   "materials": [
     "775f8fb223c6",
@@ -1528,7 +1550,8 @@
     "b643e7543acb",
     "30cc9bda4e14",
     "f8daf778a005",
-    "3ccca31f40f1"
+    "3ccca31f40f1",
+    "d1ac186235da"
   ],
   "sensors": [
     "455bb5bb4a94",
