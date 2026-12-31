@@ -82,14 +82,14 @@ def build_email_html(clusters: list[dict], site_url: str = "",
     HIGH clusters get full blurbs + key figures + all links; MEDIUM clusters get
     title + links only. LOW are dropped upstream."""
     today = dt.date.today().isoformat()
-    label = period_label or f"Week ending {today}"
+    label = period_label or f"Period ending {today}"
 
     highs = [c for c in clusters if c.get("relevance") == "high"]
     mediums = [c for c in clusters if c.get("relevance") == "medium"]
     total_articles = sum(len(c["sources"]) for c in clusters)
 
     if not clusters:
-        body = "<p>No new superhot-rock items this week.</p>"
+        body = "<p>No new superhot-rock items since last digest.</p>"
     else:
         body = ""
         if highs:
@@ -100,7 +100,7 @@ def build_email_html(clusters: list[dict], site_url: str = "",
         if mediums:
             body += ('<h2 style="font-size:15px;text-transform:uppercase;'
                      'letter-spacing:1px;color:#475569;margin:26px 0 6px;">'
-                     f'Also this week ({len(mediums)})</h2>')
+                     f'Also in this edition ({len(mediums)})</h2>')
             body += ('<ul style="padding-left:18px;margin:0;list-style:none;">'
                      + "".join(_title_cluster(c) for c in mediums) + "</ul>")
 
@@ -111,7 +111,7 @@ def build_email_html(clusters: list[dict], site_url: str = "",
 
     return f"""<!doctype html><html><body style="font-family:system-ui,sans-serif;
       max-width:680px;margin:0 auto;padding:20px;color:#0f172a;">
-      <h1 style="margin-bottom:2px;">Superhot Rock Geothermal &mdash; Weekly Digest</h1>
+      <h1 style="margin-bottom:2px;">Superhot Rock Geothermal &mdash; News Digest</h1>
       <div style="color:#64748b;margin-bottom:8px;">{label} &middot;
          {len(clusters)} story(ies) from {total_articles} article(s) &middot;
          {len(highs)} highlight(s)</div>
