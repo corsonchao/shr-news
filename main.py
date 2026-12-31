@@ -20,7 +20,7 @@ def main() -> None:
 
     # Weekly run: collect the past 7 days (168h). A little overlap with the
     # previous week is fine — the brain de-dupes by URL, so nothing repeats.
-    items = collect(cfg, since_hours=168)
+    items = collect(cfg, since_hours=96)
     print(f"collected {len(items)}")
 
     items = filter_relevant(items, cfg["relevance"])
@@ -60,7 +60,8 @@ def main() -> None:
     print(f"{len(clusters)} clusters (stories) after grouping duplicates")
 
     import datetime as _dt
-    week_start = (_dt.date.today() - _dt.timedelta(days=7)).isoformat()
+    gap = 4 if _dt.date.today().weekday() == 1 else 3   # 1 = Tuesday
+    week_start = (_dt.date.today() - _dt.timedelta(days=gap)).isoformat()
     week_end = _dt.date.today().isoformat()
     period = f"{week_start} to {week_end}"
     email_html = build_email_html(clusters, site_url=SITE_URL, period_label=period)
