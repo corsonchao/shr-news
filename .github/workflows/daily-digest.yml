@@ -2,7 +2,7 @@ name: Weekly SHR Geothermal Digest
 
 on:
   schedule:
-    - cron: '13 14 * * 5'   # Fridays 14:13 UTC. Day-of-week 5 = Friday. Times are UTC.
+    - cron: '13 14 * * 2,5'   # Fridays 14:13 UTC. Day-of-week 5 = Friday. Times are UTC. Now Tuesday also - NS
   workflow_dispatch:        # manual trigger for testing
 
 permissions:
